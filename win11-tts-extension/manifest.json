@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Win11 Neural TTS Reader",
+  "version": "1.0",
+  "description": "Uses Windows 11 Neural TTS to read selected text.",
+  "permissions": [
+    "tts",
+    "contextMenus",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
